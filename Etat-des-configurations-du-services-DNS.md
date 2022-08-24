@@ -1,5 +1,5 @@
 ## Etat de fonctionnement
-**Toutes les modifications se font dans le chemin de fichier /etc/bind sur deux fichiers spécifique**
+**Toutes les modifications se font dans le chemin de fichier /etc/bind sur deux fichiers spécifiques**
 ### 1. fichier : db.wood.domaineprojetadmin.ovh
 * Ce fichier doit être créer. 
 * **Pour l'adapter à votre zone, vous devez modifier tous les `wood.domaineprojetadmin.ovh`, par votre propre `zone`.**
