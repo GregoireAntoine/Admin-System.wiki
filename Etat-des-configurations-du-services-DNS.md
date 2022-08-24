@@ -59,7 +59,7 @@ zone "wood.domaineprojetadmin.ovh" IN {
 
 ## Configurer le service
 ### configurer le fichier /etc/bind/named.conf
-
+Ce fichier vous permet d'y déclarer votre fichier de zone.
 `
 zone "votre_domaine_parent" IN {
     type master;
@@ -67,6 +67,33 @@ zone "votre_domaine_parent" IN {
 
 };
 `
+### configurer le fichier /etc/bind/db.votre_domaine_parent
+ Ce fichier va définir les ressources records qui seront utilisées
+
+```
+$ORIGIN votre_domaine_parent.
+$TTL 86400      ; 1 day
+@           IN     SOA      ns.votre_domaine_parent.  votre_domaine_parent.(
+                                1          ; serial  
+                                21600      ; refresh (6 hours)
+                                3600       ; retry (1 hour)
+                                604800     ; expire (1 week)
+                                86400      ; minimum (1 day)
+                                )
+;
+@           IN      NS      ns.votre_domaine_parent.
+@           IN      A       votre_ip                         
+www         IN      A       votre_ip                         
+ns          IN      A       votre_ip                         
+b2b         IN      A       votre_ip                       
+mail        IN	    A	    votre_ip                        
+@	    IN      MX  10  mail.votre_domaine_parent. 
+
+# Inclus les les clés nécessaires à DNSSEC
+$INCLUDE "/etc/bind/keys/nom de votre clé 1 pour DNSSEC" ;
+$INCLUDE "/etc/bind/keys/nom de votre clé 2 pour DNSSEC" ;
+
+```
 
 
 Voici les fonctionnalités qui fonctionnent :
