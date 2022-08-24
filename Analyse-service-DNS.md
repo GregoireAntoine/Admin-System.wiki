@@ -1,6 +1,6 @@
 ## Besoins techniques
 
-L'entreprise souhaite que ces client et revendeurs puissent avoir accès à leurs site web. Le site vitrine devra être accessible depuis l'exterieur tout comme le site pour les revendeurs. Les employés de woodytoys, doivent avoir un accès depuis l'extérieur à leur e-mail. Il faut donc mettre un place un Name Server ayant autorité sur la zone de domaine qui m'a été attribué : `domaineprojetadmin.ovh`. Il faut donc un serveur accessible depuis l'internet et un logiciel DNS.
+L'entreprise souhaite que ces clients et revendeurs puissent avoir accès à leurs site web. Le site vitrine devra être accessible depuis l'exterieur tout comme le site pour les revendeurs. Les employés de woodytoys, doivent avoir un accès depuis l'extérieur à leur e-mail. Il faut donc mettre un place un Name Server ayant autorité sur la zone de domaine qui m'a été attribué : `domaineprojetadmin.ovh`. Il faut donc un serveur accessible depuis l'internet et un logiciel DNS.
 
 ## Identification et comparaison des solutions possibles
 ### Descriptif des solutions possibles
