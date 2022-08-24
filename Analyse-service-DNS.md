@@ -44,12 +44,12 @@ Il possède le module DNSSEC ce qui est un plus d'un point de vue sécurité.
 ### Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
 
- Installer bind9 sur un vps.
- Création de l'image avec le serveur Bind9 .
- Mettre les ressources records pour la zone parente domaineprojetadmin.ovh.
- Mise en place du fichier de zone.
- Mise en place de la zone dans le fichier named.conf.
- Sécurisation de l’accès vers le serveur DNS (il doit être accessible que par le port 53).
+ - Installer bind9 sur un vps.
+ - Création de l'image avec le serveur Bind9 .
+ - Mettre les ressources records pour la zone parente domaineprojetadmin.ovh.
+ - Mise en place du fichier de zone.
+ - Mise en place de la zone dans le fichier named.conf.
+ - Sécurisation de l’accès vers le serveur DNS (il doit être accessible que par le port 53).
 
 ## Bibliographie 
 [Bind9](https://linuxfr.org/forums/linux-general/posts/tout-sur-bind9#:~:text=Pour%20moi%20voici%20ce%20que,DNS%20monde%20sont%20en%20BIND)
