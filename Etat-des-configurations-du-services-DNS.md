@@ -1,9 +1,8 @@
 ## Etat de fonctionnement
-**Toutes les modifications se font dans la directory /etc/bind sur deux fichiers spécifique**
-
-### 1. named.conf 
-( Ce fichier est déjà présent lors de l'installation de bind9. )
-
+**Toutes les modifications se font dans le chemin de fichier /etc/bind sur deux fichiers spécifique**
+### 1. fichier : db.wood.domaineprojetadmin.ovh
+* Ce fichier doit être créer. 
+* **Pour l'adapter à votre zone, vous devez modifier tous les `wood.domaineprojetadmin.ovh`, par votre propre `zone`.**
 ```
 $ORIGIN wood.domaineprojetadmin.ovh.
 $TTL 86400      ; 1 day
@@ -23,17 +22,29 @@ b2b         IN      A       51.83.98.86
 mail        IN	    A	    51.83.98.86
 @	    IN      MX  10  mail.wood.domaineprojetadmin.ovh. 
 
+```
+
+
+### 2. fichier : named.conf 
+* Ce fichier est déjà présent lors de l'installation de bind9. 
+* **Ajouter votre zone**
+* Vous devez y rajouter le code ci-dessous en l'adaptant à votre zone. 
+```
+zone "wood.domaineprojetadmin.ovh" IN {
+    type master;
+    file "/etc/bind/db.wood.domaineprojetadmin.ovh";
+};
 
 ```
 
 
 
 
+
+
+
 Voici les fonctionnalités qui fonctionnent :
 
-Fonctionnalité 1
-Fonctionnalité 2
-...
-Ne fonctionnent pas :
-
-Fonctionnalité X : Accès refusés aux clients internes. Message de log : <..... >. Pistes suivies : <........ >
+* L'accès au site vitrine. 
+* L'accès au site des revendeurs.
+* Le mail
