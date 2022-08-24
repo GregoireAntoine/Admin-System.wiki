@@ -6,21 +6,40 @@ Le second site réservé au revendeurs lui doit être dynamique étant donnée q
 
 ## Identification et comparaison des solutions possibles
 ### Descriptif des solutions possibles
-A. Apache : Gratuit et open source
+A. Apache : 
+* Gratuit 
+* open source
+* Facile d'utilisation
+* Performances assez lentes pour du contenu statique
+* Performances assez rapides pour du contenu dynamique
+* Excellente documentation
+* Gratuit
+* Flexible
+* Très utilisé
 
-B. Nginx : gratuit dans sa version limité en fonctionnalité ensuite devient payant pour avoir l'entièreté des fonctionnalités 
+B. Nginx : 
+* gratuit dans sa version limité en fonctionnalité ensuite devient payant pour avoir l'entièreté des fonctionnalités 
+* 2.5x plus rapide que Apache pour du contenu statique
+* Performances assez rapides pour du contenu dynamique
+* Documentation moyenne mais qui s'améliore.
+* Dur à utiliser avec son architecture plus développée.
+* Gratuit
+* Pas spécialement très flexible
+* Très répandue
 
-C. AWS : 30 jours gratuit ensuite payant
+C. Microsoft IIS : 
+* Sécurité moyenne ,architecture repose sur windows et donc subit les mêmes failles.
+* Prix : 10.50€/mois
+* Présence de .NET
+* Accessibilité 24-7 à de l'aide 
+* Gros support technique en ligne
 
-D. Microsoft IIS : 10.50€/mois
+### Schéma Comparatif 
+Taux d'utilisation de Nginx et Apache
+![](https://github.com/GregoireAntoine/Admin-System/blob/main/image%20wiki/apachevsnginx.png)
 
-### Comparatif 
-|Technologie|Sécurité|Prix|Autre|
-|----|----|-------|------|
-|Apache |Elevé : Apache a une bonne réputation en matière de sécurité et possède une communauté de développeurs très sensibilisés aux problèmes de sécurité. |Gratuit|Flexible, lége, personnalisable, très utilisé.|
-|Nginx |Elevé : code de base en C et propose beaucoup de doc pour apporté de la sécurité supplémentaire |Version d'essai gratuit ensuite payant| Joue le rôle de Reverse-Proxy, pas spécialement très flexible, aussi très répandue|
-|AWS |Elevé : une référence quant à la RGPD |30 jours gratuit ensuite payant| Dispose de beaucoup de fonctionnalité capacité de stockage indécente si l'on y met le prix, très flexible.|
-|Microsoft IIS| Moyenne : architecture repose sur windows et donc subit les mêmes failles.|10.50€/mois|Présence de .NET, Accessibilité 24-7,Import Données, gros support technique en ligne |
+Popularité séparé par les tailles des sites les utilisants 
+![](https://github.com/GregoireAntoine/Admin-System/blob/main/image%20wiki/apachevsnginx%202.jpg)
 
 ### Choix, descriptif précis et justification de la solution
 Suite à l'analyse, J'ai retenu apache et Nginx pour la simple et bonne raison qu'il peuvent resté gratuit. Mais j'ai décidé d'utiliser Nginx et non Apache pour plusieurs raisons que je vais lister ci dessous : 
@@ -32,11 +51,13 @@ Suite à l'analyse, J'ai retenu apache et Nginx pour la simple et bonne raison q
 
 ### Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
-
- Installer les disques durs dans les slots prévus.
- Connecter le NAS au réseau local et le démarrer. Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation.
- Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-
+ * Installer Nginx sur le vps
+* Installer Mysql
+* Installer PHP
+* Configurer un utilisateur pour la base de donnée
+* Mettre en place la base de données, la table et la remplir
+* Mettre en place les pages des sites web dans le vps
+* Mettre à créer un fichier site.conf et le mettre à jour avec les servers.
 
 ## Bibliographie
 
@@ -51,3 +72,9 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 [Lien 5](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831608(v=ws.11))
 
 [Lien 6](https://www.comparatif-logiciels.fr/logiciel/microsoft-iis/)
+
+[Lien 7](https://kinsta.com/fr/blog/nginx-vs-apache/)
+
+[Lien 8](https://www.google.com/search?q=apache+vs+nginx&rlz=1C1CHBF_frBE815BE815&sxsrf=ALiCzsawSPVWEhiVYQW4L8D0aNpGlmNCQg:1661382956237&source=lnms&tbm=isch&sa=X&ved=2ahUKEwisy8TnzeD5AhUig_0HHZSIDocQ_AUoAXoECAIQAw&biw=1920&bih=969&dpr=1#imgrc=xROMgRVqa7Q2TM)
+
+[Lien 9](https://www.google.com/search?q=apache+vs+nginx&rlz=1C1CHBF_frBE815BE815&sxsrf=ALiCzsawSPVWEhiVYQW4L8D0aNpGlmNCQg:1661382956237&source=lnms&tbm=isch&sa=X&ved=2ahUKEwisy8TnzeD5AhUig_0HHZSIDocQ_AUoAXoECAIQAw&biw=1920&bih=969&dpr=1#imgrc=7nYjCBKZGhrE_M)
