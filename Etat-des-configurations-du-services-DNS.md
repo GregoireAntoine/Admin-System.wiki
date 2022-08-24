@@ -57,7 +57,16 @@ zone "wood.domaineprojetadmin.ovh" IN {
 ```
 
 
+## Configurer le service
+### configurer le fichier /etc/bind/named.conf
 
+`
+zone "votre_domaine_parent" IN {
+    type master;
+    file "/etc/bind/db.votre_domaine_parent"; #Chemin vers le fichier de zone
+
+};
+`
 
 
 Voici les fonctionnalités qui fonctionnent :
