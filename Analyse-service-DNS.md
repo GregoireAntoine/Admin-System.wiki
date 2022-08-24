@@ -49,7 +49,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
  - Mise en place du fichier de zone.
  - Mise en place de la zone dans le fichier named.conf.
  - Sécurisation de l’accès vers le serveur DNS (il doit être accessible que par le port 53).
- - Mettre en place DNSSEC
+ - Mettre en place DNSSEC.
 ## Bibliographie 
 [Bind9](https://linuxfr.org/forums/linux-general/posts/tout-sur-bind9#:~:text=Pour%20moi%20voici%20ce%20que,DNS%20monde%20sont%20en%20BIND)
 
