@@ -15,12 +15,16 @@ $TTL 86400      ; 1 day
                                 )
 ;
 @           IN      NS      ns.wood.domaineprojetadmin.ovh.
-@           IN      A       51.83.98.86
-www         IN      A       51.83.98.86
-ns          IN      A       51.83.98.86
-b2b         IN      A       51.83.98.86
-mail        IN	    A	    51.83.98.86
+@           IN      A       51.83.98.86                         # à remplacer pour votre ip
+www         IN      A       51.83.98.86                         # à remplacer pour votre ip
+ns          IN      A       51.83.98.86                         # à remplacer pour votre ip
+b2b         IN      A       51.83.98.86                         # à remplacer pour votre ip
+mail        IN	    A	    51.83.98.86                         # à remplacer pour votre ip
 @	    IN      MX  10  mail.wood.domaineprojetadmin.ovh. 
+
+# Inclus les les clés nécessaires à DNSSEC
+$INCLUDE "/etc/bind/keys/Kwood.domaineprojetadmin.ovh.+008+57526.key" ;
+$INCLUDE "/etc/bind/keys/Kwood.domaineprojetadmin.ovh.+008+21354.key" ;
 
 ```
 
@@ -30,14 +34,27 @@ mail        IN	    A	    51.83.98.86
 * **Ajouter votre zone**
 * Vous devez y rajouter le code ci-dessous en l'adaptant à votre zone. 
 ```
+// This is the primary configuration file for the BIND DNS server named.
+//
+// Please read /usr/share/doc/bind9/README.Debian.gz for information on the 
+// structure of BIND configuration files in Debian, *BEFORE* you customize 
+// this configuration file.
+//
+// If you are just adding zones, please do that in /etc/bind/named.conf.local
+
+include "/etc/bind/named.conf.options";
+include "/etc/bind/named.conf.local";
+include "/etc/bind/named.conf.default-zones";
+
+ 
 zone "wood.domaineprojetadmin.ovh" IN {
     type master;
-    file "/etc/bind/db.wood.domaineprojetadmin.ovh";
+    file "/etc/bind/db.wood.domaineprojetadmin.ovh.signed"; #Chemin vers le fichier de zone
+
 };
 
+
 ```
-
-
 
 
 
