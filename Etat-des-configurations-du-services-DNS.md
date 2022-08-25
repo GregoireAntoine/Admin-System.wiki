@@ -1,7 +1,7 @@
 ## Etat de fonctionnement
 **Toutes les modifications se font dans le chemin de fichier /etc/bind sur deux fichiers spécifiques**
 ### 1. fichier : db.wood.domaineprojetadmin.ovh
-* Ce fichier doit être créer. 
+* Ce fichier doit être créé. 
 * **Pour l'adapter à votre zone, vous devez modifier tous les `wood.domaineprojetadmin.ovh`, par votre propre `zone`.**
 ```
 $ORIGIN wood.domaineprojetadmin.ovh.
@@ -22,7 +22,7 @@ b2b         IN      A       51.83.98.86                         # à remplacer p
 mail        IN	    A	    51.83.98.86                         # à remplacer pour votre ip
 @	    IN      MX  10  mail.wood.domaineprojetadmin.ovh. 
 
-# Inclus les les clés nécessaires à DNSSEC
+# Inclus les clés nécessaires à DNSSEC
 $INCLUDE "/etc/bind/keys/Kwood.domaineprojetadmin.ovh.+008+57526.key" ;
 $INCLUDE "/etc/bind/keys/Kwood.domaineprojetadmin.ovh.+008+21354.key" ;
 
