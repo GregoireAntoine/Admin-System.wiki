@@ -6,9 +6,9 @@ Welcome to the adminII wiki!
 
 ## Répartition des tâches
 ATTENTION : Certaines étapes valent 2 étoiles, d'autres 3. Assurez-vous bien que votre répartition permette à chaque étudiant d'obtenir 5 étoiles pour chaque compétence de base!
-| | DNS | Web |  
-| ------------- | ------------- |------------- |
-|Analyse|Grégoire|Grégoire|
-|Configuration|Grégoire|Grégoire|
-|Documentation|Grégoire|Grégoire|
-|Sécurité|Grégoire|Grégoire|
+| | DNS | Web |  mail
+| ------------- | ------------- |------------- |------------- |
+|Analyse|Grégoire|Grégoire||
+|Configuration|Grégoire||Grégoire|
+|Documentation|Grégoire|Grégoire||
+|Sécurité|Grégoire|Grégoire||
