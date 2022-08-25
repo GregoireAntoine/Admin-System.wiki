@@ -44,11 +44,15 @@ Le fichier de zone se trouve dans le fichier [db.wood.domaineprojetadmin.ovh](ht
 
 ### Procédure en cas d'ajout d'une nouvelle page web
 1. S'il se trouve dans une nouvelle zone alors renseigner la zone ainsi que le fichier de zone dans le fichier named.conf. Sinon passer directement à l'étape 2a.
+
 2a. Si le site se trouve dans la même zone que celle déjà en place, simplement rajouter le sous-domaine auquel il appartient dans un record A et indiquer l'adresse ip dans le fichier db.votre_domaine.
+
 2b. Si le site web se trouve dans une nouvelle zone, il faut recréer un nouveau fichier de zone renseigné avant dans le fichier named.conf. et le remplir avec les données qui lui sont propres tel indiqué ci-dessus dans la partie `Le fichier db.wood.domaineprojetadmin.ovh contient`
 
 ### Procédure en cas de retrait d'une page web
+
 1. Enlever son sous-domaine du fichier db.votre_domaine_parent
+
 2. Si ce fichier ne contient plus rien alors le supprimer et supprimer l'indication de ce fichier de zone dans named.conf.
 
 
