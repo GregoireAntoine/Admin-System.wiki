@@ -5,7 +5,7 @@ L'entreprise souhaite que ces clients et revendeurs puissent avoir accès à leu
 ## Identification et comparaison des solutions possibles
 ### Descriptif des solutions possibles
 A. Bind 9 : Est un logiciel de serveur de noms polyvalent. Il a évolué pour devenir un système DNS très flexible et complet. 
-Fonctionnalité : 
+ 
 * Vues multiples
 * Signatures de transaction
 * Extensions de sécurité DNS (DNSSEC)
@@ -13,14 +13,18 @@ Fonctionnalité :
 * Fonction de limitation du taux de réponse
 * Beaucoup de documentation et tuto en ligne
 * Gratuit
+
 B. Dnsmasq
+
 * Prise en charge complète d'IPv6.
 * Léger et a un faible encombrement ( adapté aux routeurs et pare-feu à ressources limitées )
 * Peut mettre en cache les types d'enregistrements courants
 * La validation DNSSEC peut être effectuée sur les réponses DNS des serveurs de noms en amont
 * Documentation sur Github mais assez mal faite
 * Demo gratuite mais ensuite payant
+
 C. Power DNS
+
 *  logiciel gratuit
 * Opensource
 * Peut répondre à la fois aux petits et aux grands besoins
@@ -50,6 +54,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
  - Mise en place de la zone dans le fichier named.conf.
  - Sécurisation de l’accès vers le serveur DNS (il doit être accessible que par le port 53).
  - Mettre en place DNSSEC.
+
 ## Bibliographie 
 [Bind9](https://linuxfr.org/forums/linux-general/posts/tout-sur-bind9#:~:text=Pour%20moi%20voici%20ce%20que,DNS%20monde%20sont%20en%20BIND)
 
