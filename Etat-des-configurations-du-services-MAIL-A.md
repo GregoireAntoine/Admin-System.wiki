@@ -485,7 +485,7 @@ Fonctionnalité L'envoie de mail d'une adresse de l'entreprise vers l'extérieur
 Fonctionnalité La réception de mail envoyé depuis une adresse mail extérieur.
 Fonctionnalité L'échange de message entre adresse mail interne.
 Fonctionnalité L'échange de mail en interne en utilisant les allias.
-...
+
 
 
 Ne fonctionnent pas :
