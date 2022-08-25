@@ -7,7 +7,7 @@ sudo apt install dovecot-imapd dovecot-pop3d
 
 Générer clé ssl 
 ```
-
+openssl req -newkey rsa:4096 -sha512 -x509 -days 365 -nodes -keyout /etc/dovecot/private/dovecot.key -out /etc/dovecot/private/dovecot.pem
 ```
 Configuration fichier /etc/dovecot/dovecot.conf
 ```
