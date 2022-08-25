@@ -247,7 +247,7 @@ disable_plaintext_auth = no
 #!include auth-static.conf.ext
 
 ```
-dans le fichier /etc/dovecot/conf.d/10-mail.conf décommentez
+dans le fichier /etc/dovecot/conf.d/10-mail.conf décommenter
 ```
 mail_location = maildir:~/Maildir
 inbox = yes
