@@ -1,6 +1,6 @@
 ## Besoins techniques
 
-L'entreprise souhaite que ces clients et revendeurs puissent avoir accès à leurs site web. Le site vitrine devra être accessible depuis l'exterieur tout comme le site pour les revendeurs. Les employés de woodytoys, doivent avoir un accès depuis l'extérieur à leur e-mail. Il faut donc mettre un place un Name Server ayant autorité sur la zone de domaine qui m'a été attribué : `domaineprojetadmin.ovh`. Il faut donc un serveur accessible depuis l'internet et un logiciel DNS.
+L'entreprise souhaite que ses clients et revendeurs puissent avoir accès à ses sites web. Le site vitrine devra être accessible depuis l'extérieur tout comme le site pour les revendeurs. Les employés de woodytoys, doivent avoir un accès depuis l'extérieur à leur e-mail. Il faut donc mettre en place un Name Server ayant autorité sur la zone de domaine qui m'a été attribué : `domaineprojetadmin.ovh`. Il faut donc un serveur accessible depuis l'internet et un logiciel DNS.
 
 ## Identification et comparaison des solutions possibles
 ### Descriptif des solutions possibles
@@ -11,7 +11,7 @@ A. Bind 9 : Est un logiciel de serveur de noms polyvalent. Il a évolué pour de
 * Extensions de sécurité DNS (DNSSEC)
 * Prend en charge la version 6 du protocole Internet
 * Fonction de limitation du taux de réponse
-* Beaucoup de documentation et tuto en ligne
+* Beaucoup de documentations et tutos en ligne
 * Gratuit
 
 B. Dnsmasq
@@ -21,7 +21,7 @@ B. Dnsmasq
 * Peut mettre en cache les types d'enregistrements courants
 * La validation DNSSEC peut être effectuée sur les réponses DNS des serveurs de noms en amont
 * Documentation sur Github mais assez mal faite
-* Demo gratuite mais ensuite payant
+* Démo gratuite mais ensuite payante
 
 C. Power DNS
 
@@ -41,7 +41,7 @@ Comparaison du taux de réussite par rapport au nombre de requêtes
 ### Choix, descriptif précis et justification de la solution
 J'ai décidé d'utiliser Bind9.
 
-Bind est un logiciel très complet, très bien documenté, assez facile à prendre en main et facile d'installation. De plus il fait Résolveur et SOA ce qui est primordial dans le cadre de ce projet. Aussi c'est un logiciel OpenSource, il est très stable et correspond à 80% des DNS mondiaux. De nombreux tutoriels sont disponible en ligne ce qui permet de résoudre la plus part des problèmes rencontrés en un rien de temps. 
+Bind est un logiciel très complet, très bien documenté, assez facile à prendre en main et facile d'installation. De plus, il fait Résolveur et SOA ce qui est primordial dans le cadre de ce projet. Aussi, c'est un logiciel OpenSource, il est très stable et correspond à 80% des DNS mondiaux. De nombreux tutoriels sont disponibles en ligne ce qui permet de résoudre la plupart des problèmes rencontrés en un rien de temps. 
 
 Il possède le module DNSSEC ce qui est un plus d'un point de vue sécurité.
 
