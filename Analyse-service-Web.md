@@ -45,7 +45,7 @@ Popularité séparée par les tailles des sites les utilisant.
 Suite à l'analyse, j'ai retenu Apache et Nginx pour la simple et bonne raison qu'ils peuvent rester gratuits. J'ai cependant décidé d'utiliser Nginx et non Apache pour plusieurs raisons que je vais lister ci dessous : 
 * Large communauté, ce qui est pratique pour poser des questions et résoudre certains problèmes 
 * Offre un énorme avantage de vitesse par rapport au serveur HTTP Apache lors de la livraison de contenu web statique.
-* Approche axée sur les événements  : Cela consiste à traiter plusieurs requêtes dans un seul thread.
+* Approche axée sur les événements  : cela consiste à traiter plusieurs requêtes dans un seul thread.
 * Surpasse Apache dans la gestion du contenu statique.
 * Au même niveau que Apache dans les contenus dynamiques
 
