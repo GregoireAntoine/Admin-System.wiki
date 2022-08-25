@@ -1,1 +1,1 @@
-![Schéma](https://github.com/GregoireAntoine/Admin-System/blob/main/sch%C3%A9ma%20woodytoys.PNG)
+![Schéma](https://github.com/GregoireAntoine/Admin-System/blob/main/image%20wiki/schema%20woood.PNG)
