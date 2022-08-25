@@ -1,32 +1,31 @@
 Identification des risques
-## 1. l’empoisonnement (cache poisoning)
-### attaque 
-technique permettant de leurrer les serveurs DNS afin de leur faire croire qu'ils reçoivent une réponse valide à une requête qu'ils effectuent, alors qu'elle est frauduleuse. Cela laisse la possibilité à des pirates de venir leurrer les serveurs DNS afin de leur faire croire qu'ils reçoivent une réponse valide à une requête qu'ils effectuent alors que les informations transmises sont frauduleuses. Ces réponses frauduleuses vont être stockées dans la cache du serveur et redistribuées à tout les clients qui en feront la demande. Cela peut mener à une redirection d'un nom de domaine sur vers une ip non sûr et mettre les utilisateurs et leurs informations en danger.  
+## 1. L’empoisonnement (cache poisoning)
+### Attaque 
+Technique permettant de leurrer les serveurs DNS afin de leur faire croire qu'ils reçoivent une réponse valide à une requête qu'ils effectuent alors qu'elle est frauduleuse. Cela laisse la possibilité à des pirates de venir leurrer les serveurs DNS afin de leur faire croire qu'ils reçoivent une réponse valide à une requête qu'ils effectuent alors que les informations transmises sont frauduleuses. Ces réponses frauduleuses vont être stockées dans la cache du serveur et redistribuées à tous les clients qui en feront la demande. Cela peut mener à une redirection d'un nom de domaine sur vers une ip non sûre et mettre les utilisateurs et leurs informations en danger.  
 
 
 
-## 2. le déni de service 
-Cette attaque a pour objectif de rendre l’accès à
-un service impossible ou très pénible. Cette attaque peut se faire de manière brutale
+## 2. Le déni de service 
+Cette attaque a pour objectif de rendre l’accès à un service impossible ou très pénible. Cette attaque peut se faire de manière brutale
 (saturation des serveurs par envoi massif de requêtes simultanées pour surcharger le serveur et qu'il crache) ou plus subtile si
-l’attaquant essaie d’épuiser une ressource rare sur le serveur. Le plus souvent ces attaques sont menées par des milliers ou dizaines de milliers d'ordinateurs infectés d'un logiciel malveillant qui lance des requêtes de façon simultané depuis chaque ordinateurs.
+l’attaquant essaie d’épuiser une ressource rare sur le serveur. Le plus souvent, ces attaques sont menées par des milliers ou dizaines de milliers d'ordinateurs infectés d'un logiciel malveillant qui lance des requêtes de façon simultanée depuis chaque ordinateur.
 
 
 
 ## 3. DNS Spoofing
-L'objectif de cette attaque est de rediriger, à leur insu, des Internautes vers des sites pirates. Le pirate va réaliser cela en sniffant le réseaux afin de récupérer le numéro d'identification du dns. Une fois ce numéro récupérer, il peut rediriger le trafic d'un serveur dns vers un ip frauduleux en répondant à ça place aux requêtes reçues.
+L'objectif de cette attaque est de rediriger, à leur insu, des Internautes vers des sites pirates. Le pirate va réaliser cela en sniffant le réseau afin de récupérer le numéro d'identification du dns. Une fois ce numéro récupéré, il peut rediriger le trafic d'un serveur dns vers un ip frauduleux en répondant à sa place aux requêtes reçues.
 
 
 
 
 Choix des contre-mesures et justification.
-### l’empoisonnement (cache poisoning)
-* ajouter des vérifications supplémentaires tels que DNSSEC pour valider l'intégrité du nom de domaine.
+### L’empoisonnement (cache poisoning)
+* ajouter des vérifications supplémentaires telles que DNSSEC pour valider l'intégrité du nom de domaine.
 * Mettre en place un Time to Live plus faible afin de ne pas saturer la cache avec des informations corrompues
 * Remettre à 0 la mémoire cache du serveur afin de ne pas la saturer avec des informations trop vieilles
-* Utilisez le cryptage de bout en bout pour toutes les requêtes et les réponses. Certificat SSL
+* Utiliser le cryptage de bout en bout pour toutes les requêtes et les réponses. Certificat SSL
 
-### le déni de service 
+### Le déni de service 
 * Installer des systèmes d’alerte efficaces et automatiques
 * Sauver régulièrement les données dans un serveur qui n'est pas toujours online
 * Avoir une architecture composée de plusieurs serveurs offrant le même service 
@@ -42,7 +41,7 @@ Choix des contre-mesures et justification.
 
 ## Mise en place des contre-mesures
 ### DNSSEC
-* ce rendre dans le fichier bind `cd /etc/bind`
+* Se rendre dans le fichier bind `cd /etc/bind`
 * On crée une Zone Signing Key (ZSK) avec une clé de 4096 bits en RSASHA256 : `dnssec-keygen -a RSASHA256 -b 4096 -n ZONE nom de domaine`
 * On crée maintenant une Key Signing Key (KSK), toujours avec une clé de 4096 bits en RSASHA256 : `dnssec-keygen -f KSK -a RSASHA256 -b 4096 -n ZONE nom de domaine`
 * Ajout des clés publiques dans le fichier de zone : `for key in 's Kskyminds.net*.key'
@@ -54,7 +53,7 @@ done`
 
 * Ajout de la zone signée dans la configuration BIND : `sudo nano /etc/bind/named.conf.options`
 
-* ajout du bloc 
+* Ajout du bloc 
 ```
 
 options {
@@ -86,6 +85,6 @@ zone "domaine" {
 
 Identification des risques résiduels (non-couverts par des contre-mesures)
 *  Logiciel malveillant 
-* La modification de donnée des fichiers de zone
+* La modification de données des fichiers de zone
 
 
