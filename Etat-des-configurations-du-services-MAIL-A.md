@@ -167,7 +167,7 @@ unverified_recipient_reject_code = 550
 unverified_sender_reject_code = 550
 
 ```
-Second fichier à modifier 
+### Second fichier à modifier : master.cf
 
 ```
 #
