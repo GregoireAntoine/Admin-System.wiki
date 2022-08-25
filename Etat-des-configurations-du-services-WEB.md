@@ -1,5 +1,5 @@
 ## Etat de fonctionnement
-outes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]).
+Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]).
 
 Voici les fonctionnalités qui fonctionnent :
 
