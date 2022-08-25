@@ -41,7 +41,7 @@ Comparaison du taux de réussite par rapport au nombre de requêtes
 ### Choix, descriptif précis et justification de la solution
 J'ai décidé d'utiliser Bind9.
 
-Bind est un logiciel très complet, très bien documenté, assez facile à prendre en main et facile d'installation. De plus, il fait Résolveur et SOA ce qui est primordial dans le cadre de ce projet. Aussi, c'est un logiciel OpenSource, il est très stable et correspond à 80% des DNS mondiaux. De nombreux tutoriels sont disponibles en ligne ce qui permet de résoudre la plupart des problèmes rencontrés en un rien de temps. 
+Bind9 est un logiciel très complet, très bien documenté, assez facile à prendre en main et facile d'installation. De plus, il fait Résolveur et SOA ce qui est primordial dans le cadre de ce projet. Aussi, c'est un logiciel OpenSource, il est très stable et correspond à 80% des DNS mondiaux. De nombreux tutoriels sont disponibles en ligne ce qui permet de résoudre la plupart des problèmes rencontrés en un rien de temps. 
 
 Il possède le module DNSSEC ce qui est un plus d'un point de vue sécurité.
 
