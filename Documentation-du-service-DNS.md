@@ -67,4 +67,5 @@ Procédure de test 2 : Taper la commande `dig wood.domaineprojetadmin.ovh` pour 
 ### Erreurs fréquentes
 
 Oubli du point à la fin du nom de domaine dans le fichier db.nom_de_domaine. au niveau du $ORIGIN => le fichier de zone n'est pas considéré
+
 Mauvaises indication du port => Aucunes résolution n'arrive dans le serveur.
