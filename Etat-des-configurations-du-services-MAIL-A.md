@@ -1,6 +1,6 @@
 ## Etat de fonctionnement
 ### Base de donnée mysql
-1. création de la base de donnée
+1. création de la base de données
 Installer mysql si ce n'est pas fait.
 ```
 sudo apt update
@@ -39,7 +39,7 @@ Créer la table des utilisateurs
 CREATE TABLE virtual_users(domain_id int NOT NULL, password varchar(250) NOT NULL,email varchar(250) NOT NULL);
 ```
 
-insérez le domaine dans la table  virtual_domains 
+insérer le domaine dans la table  virtual_domains 
 ```
 INSERT INTO virtual_domains(name ) VALUES ('wood.domaineprojetadmin.ovh');
 ```
@@ -487,10 +487,10 @@ Redémarrez le service postfix `sudo service postfix restart`
 
 Voici les fonctionnalités qui fonctionnent :
 
-Fonctionnalité L'envoie de mail d'une adresse de l'entreprise vers l'extérieur.
+Fonctionnalité L'envoi de mail d'une adresse de l'entreprise vers l'extérieur.
 Fonctionnalité La réception de mail envoyé depuis une adresse mail extérieur.
-Fonctionnalité L'échange de message entre adresse mail interne.
-Fonctionnalité L'échange de mail en interne en utilisant les allias.
+Fonctionnalité L'échange de messages entre adresse mail interne.
+Fonctionnalité L'échange de mails en interne en utilisant les allias.
 
 
 
