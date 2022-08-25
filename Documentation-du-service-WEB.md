@@ -49,7 +49,7 @@ sudo apt update
 2 possibilités : 
 1. supprimer le server du fichier .conf pour ne plus avoir accès avec le navigateur à celle-ci
 2. Faire l'étape 1 et supprimer le fichier 
-3. faire un `sudo systemctl nginx reload`
+faire un `sudo systemctl nginx reload`
 
 
 ### Procédure en cas d'ajout d'une nouvelle page web à part entière
