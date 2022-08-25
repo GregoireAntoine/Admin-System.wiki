@@ -496,4 +496,4 @@ Fonctionnalité L'échange de mails en interne en utilisant les allias.
 
 Ne fonctionnent pas :
 
-Fonctionnalité de vérification de spam ( spamassasin )  : fait bugger tout postfix. Message de log : <Chargement smtp impossible>. 
+Fonctionnalité de vérification de spam ( spamassasin )  : fait bugger tout postfix. Message de log : Chargement smtp impossible. 
