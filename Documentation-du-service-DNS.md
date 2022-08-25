@@ -59,7 +59,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * Vous pouvez tout d'abord regarder ce que votre navigateur vous indique.
 * Logs : /var/log/syslog et /var/log/daemon. 
 
-SI c'est un problème de propagation, vous pouvez consulter le [site ](https://www.whatsmydns.net/) afin de vous renseigner sur la propagation de votre ressource à travers le monde.
+Si c'est un problème de propagation, vous pouvez consulter ce [site ](https://www.whatsmydns.net/) afin de vous renseigner sur la propagation de votre ressource à travers le monde.
 
 Procédure de test 1 : Taper la commande `nslookup wood.domaineprojetadmin.ovh `pour tester la joignabilité du service. Si résultat ANSWER: 0 : Le problème vient du fait que votre adresse n'est pas résolvable.
 
