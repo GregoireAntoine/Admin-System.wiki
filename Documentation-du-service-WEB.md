@@ -85,7 +85,12 @@ Lorsque vous effectuez un changements dans le fichier .conf , veillez à effectu
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-Logs : /var/log/nginx/error.log
+Logs : 
+
+access_log /var/log/nginx/vhost/example.com_access.log upstream;
+
+error_log /var/log/nginx/vhost/example.com_error.log;
+
 
 Procédure de test 1 : Taper la commande sudo nginx -t pour tester le code des fichiers utiliser par nginx. Si résultat affiche errors : Le problème vient de la ligne qu'il indique, sinon, le problème ailleurs.
 
