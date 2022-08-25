@@ -472,6 +472,12 @@ query = SELECT 1 FROM virtual_users WHERE email='%s'
 
 ```
 
+le fichier virtual va permettre de faire des allias entre une adresse mail et un ou des noms 
+
+```
+adresse mail de contact              nom de la secrétaire
+contact@wood.domaineprojetadmin.ovh  sabine
+```
 
 
 Redémarrez le service postfix `sudo service postfix restart`
