@@ -23,7 +23,7 @@ Choix des contre-mesures et justification.
 
 * Désactiver l'utilisateur root afin de ne pas laisser l'occasion aux pirates d'avoir accès à un utilisateur ayant tous les droits.
 
-* Définir un client alive interval assez court pour ne pas laisser des sessions occupant un port ouvert alors qu'elles ne sont plus utilisées
+* Définir un client alive interval assez court pour ne pas laisser des sessions ouvertes occupant un port alors qu'elles ne sont plus utilisées
 
 * Obliger chaque utilisateur à utiliser un mot de passe fort
 
