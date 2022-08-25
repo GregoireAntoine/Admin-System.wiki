@@ -43,6 +43,7 @@ sudo apt install mysql-server
 ## Maintenance
 
 ### Procédure pour mettre à jour le(s) logiciel(s) serveur
+
 sudo apt update
 
 ### Procédure en cas de retrait d'une page web
@@ -59,6 +60,7 @@ Simplement modifier le fichier et ensuite le sauver.
 Toujours préférable de faire un `sudo systemctl nginx reload`
 
 ### Procédure en cas d'ajout d'une nouvelle page web à part entière
+
 Vous devez mettre le ou les fichiers composants la page web dans un dossier qui doit lui même se trouver dans la directory /www.
 
 Une fois cela fait, vous devez créer un `server{}` dans le fichier site /var/www/nginx/siteadmin.conf. dans server{} vous insèrerez `server_name  [l'adresse à laquelle votre site doit être accessible];`
@@ -80,6 +82,7 @@ Une fois tout cela effectué, faite un `sudo systemctl nginx reload`.
 `sudo systemctl status nginx` vous permettra de voir des informations sur le service comme son état (active/inactive) la place qu'il utilise en mémoire vive, etc)
 
 Lorsque vous effectuez un changements dans le fichier .conf , veillez à effectuer un `sudo nginx -t `
+
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
 Logs : /var/log/nginx/error.log
@@ -91,5 +94,7 @@ Procédure de test 2 : taper l'url du site du client ou des revendeurs. Certrain
 ### Erreurs fréquentes
 
 Oublie d'accolade dans le fichier .conf => nginx ne démarre pas
+
 Permissions incorrectes sur le fichier .conf => La page demandée ne s'affiche pas
+
 Le driver php n'est pas démarrer => la page php affiche could not find the driver 
