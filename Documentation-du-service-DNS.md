@@ -1,7 +1,7 @@
 ## Organisation des configurations
-Les fichiers de configuration du DNS se trouve [ici](https://github.com/GregoireAntoine/Admin-System/tree/main/DNS)
+Les fichiers de configuration du DNS se trouvent [ici](https://github.com/GregoireAntoine/Admin-System/tree/main/DNS)
 
-Ils ont organisés de la manière suivante :
+Ils sont organisés de la manière suivante :
 
 La ou les zones ainsi que leurs chemins d'accès se trouvent dans le fichier [named.conf](https://github.com/GregoireAntoine/Admin-System/blob/main/DNS/named.conf) situé dans le chemin /etc/bind.
 
@@ -43,17 +43,17 @@ Le fichier de zone se trouve dans le fichier [db.wood.domaineprojetadmin.ovh](ht
 * sudo apt-get update
 
 ### Procédure en cas d'ajout d'une nouvelle page web
-1. Si il se trouve dans une nouvelle zone alors renseigner la zone ainsi que le fichier de zone dans le fichier named.conf. Sinon passer directement à l'étape 2a.
+1. S'il se trouve dans une nouvelle zone alors renseigner la zone ainsi que le fichier de zone dans le fichier named.conf. Sinon passer directement à l'étape 2a.
 2a. Si le site se trouve dans la même zone que celle déjà en place, simplement rajouter le sous-domaine auquel il appartient dans un record A et indiquer l'adresse ip dans le fichier db.votre_domaine.
-2b. Si il le site web se trouve dans une nouvel zone, il faut récréer un nouveau fichier de zone renseigner plutôt dans le fichier named.conf. Et le remplir avec les données qui lui sont propre tel indiqué ci dessus dans la partie `Le fichier db.wood.domaineprojetadmin.ovh contient`
+2b. Si le site web se trouve dans une nouvelle zone, il faut recréer un nouveau fichier de zone renseigné avant dans le fichier named.conf. et le remplir avec les données qui lui sont propres tel indiqué ci-dessus dans la partie `Le fichier db.wood.domaineprojetadmin.ovh contient`
 
 ### Procédure en cas de retrait d'une page web
-1. Enlevé son sous domaine du fichier db.votre_domaine_parent
+1. Enlever son sous-domaine du fichier db.votre_domaine_parent
 2. Si ce fichier ne contient plus rien alors le supprimer et supprimer l'indication de ce fichier de zone dans named.conf.
 
 
 ## Troubleshooting
-### Procédures et collecte d'information
+### Procédures et collecte d'informations
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 * Vous pouvez tout d'abord regarder ce que votre navigateur vous indique.
@@ -69,4 +69,4 @@ Procédure de test 2 : Taper la commande `dig wood.domaineprojetadmin.ovh` pour 
 
 Oubli du point à la fin du nom de domaine dans le fichier db.nom_de_domaine. au niveau du $ORIGIN => le fichier de zone n'est pas considéré
 
-Mauvaises indication du port => Aucunes résolution n'arrive dans le serveur.
+Mauvaises indications du port => Aucune résolution n'arrive dans le serveur.
