@@ -14,6 +14,10 @@ l’attaquant essaie d’épuiser une ressource rare sur le serveur.
 
 Le DNS spoofing est une forme d'attaque usurpant des adresses IPs. Cette attaque correspond au fait de modifier l'adresse ip de destination d'un nom de domaine. Le DNS Spoofing est un terme générique pour toute une série de scénarios d’attaque. Les différents intérêt 
 
+
+
+
+
 Choix des contre-mesures et justification.
 
 Identification des risques résiduels (non-couverts par des contre-mesures
