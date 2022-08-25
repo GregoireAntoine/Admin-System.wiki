@@ -1,7 +1,7 @@
 ## Organisation des configurations
 Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant).
 
-Ils ont organisés de la manière suivante :
+Ils sont organisés de la manière suivante :
 
 Les utilisateurs sont définis dans le fichier xxx.cfg
 Le service principal est configuré dans le fichier yyy.cfg
@@ -14,7 +14,7 @@ Le service principal est configuré dans le fichier yyy.cfg
 ### Procédure en cas d'ajout d'une nouvelle page web
 
 ## Troubleshooting
-### Procédures et collecte d'information
+### Procédures et collecte d'informations
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
